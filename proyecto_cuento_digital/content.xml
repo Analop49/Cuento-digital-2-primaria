@@ -1,0 +1,1138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260521170013927ELT</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260521170013CRCHU2</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779374803387</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpfltdah-r7y1bvgf1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Creamos nuestro cuento digital</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Creamos nuestro cuento digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Creamos nuestro cuento digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Creamos nuestro cuento digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdah-r7y1bvgf1</odePageId>
+      <odeBlockId>block-1779289174825-wq9yuq5ma</odeBlockId>
+      <blockName>Creamos nuestro cuento digital</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdah-r7y1bvgf1</odePageId>
+          <odeBlockId>block-1779289174825-wq9yuq5ma</odeBlockId>
+          <odeIdeviceId>idevice-1779289174823-i8dy9grzb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>2º de Educación Primaria – Lengua Castellana y Literatura</strong></p>
+<p>¡Bienvenidos a nuestro proyecto! En esta aventura vamos a crear un cuento digital utilizando dibujos, frases sencillas y nuestra propia voz. Trabajaremos en equipo, aprenderemos a usar herramientas digitales y presentaremos nuestro cuento a los compañeros y compañeras.</p>
+<p><strong>¿Qué vamos a aprender?</strong><br />- Inventar un cuento<br />- Dibujar personajes y escenarios<br />- Usar herramientas digitales de forma responsable<br />- Trabajar en equipo<br />- Presentar nuestro trabajo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779289174823-i8dy9grzb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>2º de Educación Primaria – Lengua Castellana y Literatura</strong></p>\n<p>¡Bienvenidos a nuestro proyecto! En esta aventura vamos a crear un cuento digital utilizando dibujos, frases sencillas y nuestra propia voz. Trabajaremos en equipo, aprenderemos a usar herramientas digitales y presentaremos nuestro cuento a los compañeros y compañeras.</p>\n<p><strong>¿Qué vamos a aprender?</strong><br />- Inventar un cuento<br />- Dibujar personajes y escenarios<br />- Usar herramientas digitales de forma responsable<br />- Trabajar en equipo<br />- Presentar nuestro trabajo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdan-wzwy4fq27</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdan-wzwy4fq27</odePageId>
+      <odeBlockId>block-1779289812561-9627qvqut</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdan-wzwy4fq27</odePageId>
+          <odeBlockId>block-1779289812561-9627qvqut</odeBlockId>
+          <odeIdeviceId>idevice-1779289812559-bnb179p2q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿En qué consiste este proyecto?</strong></p>
+<p>En este proyecto el alumnado de 2º de Educación Primaria elaborará un cuento digital sencillo mediante el uso de herramientas digitales adaptadas a su edad. A través de actividades motivadoras, el alumnado desarrollará la creatividad, la expresión oral y escrita, el trabajo cooperativo y el uso responsable de la tecnología.</p>
+<p><strong>Datos del proyecto</strong><br /><strong>Nivel educativo: </strong>2º de Educación Primaria<br /><strong>Área:</strong> Lengua Castellana y Literatura<br /><strong>Temporalización:</strong> 7 sesiones de 60 minutos<br /><strong>Idioma: </strong>Castellano</p>
+<p><strong>Producto final</strong></p>
+<p>El alumnado creará un cuento digital en pequeños grupos utilizando dibujos, frases sencillas y grabaciones de voz para posteriormente presentarlo al grupo clase.</p>
+<p><strong>¿Qué aprenderemos?</strong><br />- Crear historias sencillas<br />- Escribir frases breves<br />- Dibujar personajes y escenarios<br />- Utilizar herramientas digitales básicas<br />- Trabajar en equipo de forma respetuosa</p>
+<p><strong>Metodología</strong></p>
+<p>El proyecto se desarrollará mediante aprendizaje cooperativo y actividades manipulativas y digitales adaptadas al nivel madurativo del alumnado, respetando los principios del Diseño Universal para el Aprendizaje (DUA).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779289812559-bnb179p2q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿En qué consiste este proyecto?</strong></p>\n<p>En este proyecto el alumnado de 2º de Educación Primaria elaborará un cuento digital sencillo mediante el uso de herramientas digitales adaptadas a su edad. A través de actividades motivadoras, el alumnado desarrollará la creatividad, la expresión oral y escrita, el trabajo cooperativo y el uso responsable de la tecnología.</p>\n<p><strong>Datos del proyecto</strong><br /><strong>Nivel educativo: </strong>2º de Educación Primaria<br /><strong>Área:</strong> Lengua Castellana y Literatura<br /><strong>Temporalización:</strong> 7 sesiones de 60 minutos<br /><strong>Idioma: </strong>Castellano</p>\n<p><strong>Producto final</strong></p>\n<p>El alumnado creará un cuento digital en pequeños grupos utilizando dibujos, frases sencillas y grabaciones de voz para posteriormente presentarlo al grupo clase.</p>\n<p><strong>¿Qué aprenderemos?</strong><br />- Crear historias sencillas<br />- Escribir frases breves<br />- Dibujar personajes y escenarios<br />- Utilizar herramientas digitales básicas<br />- Trabajar en equipo de forma respetuosa</p>\n<p><strong>Metodología</strong></p>\n<p>El proyecto se desarrollará mediante aprendizaje cooperativo y actividades manipulativas y digitales adaptadas al nivel madurativo del alumnado, respetando los principios del Diseño Universal para el Aprendizaje (DUA).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpfltdan-wzwy4fq27</odePageId>
+      <odeBlockId>block-1779290405477-be989d148</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdan-wzwy4fq27</odePageId>
+          <odeBlockId>block-1779290405477-be989d148</odeBlockId>
+          <odeIdeviceId>idevice-1779290405475-3apfududr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779290405475-3apfududr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdao-ojxw5wkv4</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>🔐 Seguridad digital</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🔐 Seguridad digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🔐 Seguridad digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdao-ojxw5wkv4</odePageId>
+      <odeBlockId>block-1779291054496-mb3be0px2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdao-ojxw5wkv4</odePageId>
+          <odeBlockId>block-1779291054496-mb3be0px2</odeBlockId>
+          <odeIdeviceId>idevice-1779291054493-rykf2msjs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Trabajamos seguros en internet</strong></p>
+<p>Cuando usamos ordenadores, tablets o internet debemos hacerlo de forma responsable y segura. En este proyecto aprenderemos a cuidar nuestros datos personales, respetar a los demás y utilizar correctamente las herramientas digitales.</p>
+<p><strong>Normas importantes</strong><br />- No compartimos datos personales<br />- Respetamos a los compañeros y compañeras<br />- Cuidamos los dispositivos<br />- Pedimos ayuda si algo no funciona<br />- Utilizamos internet de forma segura</p>
+<p><img src="{{context_path}}/content/resources/Cuida tu identidad digital.png" width="800" height="2000" alt="“Infografía sobre seguridad digital para alumnado de 2º de Primaria”" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779291054493-rykf2msjs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Trabajamos seguros en internet</strong></p>\n<p>Cuando usamos ordenadores, tablets o internet debemos hacerlo de forma responsable y segura. En este proyecto aprenderemos a cuidar nuestros datos personales, respetar a los demás y utilizar correctamente las herramientas digitales.</p>\n<p><strong>Normas importantes</strong><br />- No compartimos datos personales<br />- Respetamos a los compañeros y compañeras<br />- Cuidamos los dispositivos<br />- Pedimos ayuda si algo no funciona<br />- Utilizamos internet de forma segura</p>\n<p><img src=\"{{context_path}}/content/resources/Cuida tu identidad digital.png\" width=\"800\" height=\"2000\" alt=\"“Infografía sobre seguridad digital para alumnado de 2º de Primaria”\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdap-qa6rg7ezv</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>🧰 Recursos y herramientas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🧰 Recursos y herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🧰 Recursos y herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdap-qa6rg7ezv</odePageId>
+      <odeBlockId>block-1779291670286-7w0xvei7a</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdap-qa6rg7ezv</odePageId>
+          <odeBlockId>block-1779291670286-7w0xvei7a</odeBlockId>
+          <odeIdeviceId>idevice-1779291670285-hyscxu97v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Herramientas y recursos para aprender</strong></p>
+<p>Durante el proyecto utilizaremos diferentes recursos digitales para ayudarnos a crear nuestro cuento digital. Estos materiales servirán para aprender, investigar y mejorar nuestras creaciones.</p>
+<p><strong>Recursos para el alumnado</strong><br />Aquí encontrarás vídeos, herramientas y ejemplos para ayudarte a crear tu cuento digital.</p>
+<p><strong>Recursos para el profesorado</strong><br />Espacio con aplicaciones, herramientas y materiales digitales útiles para organizar y enriquecer el trabajo en el aula.</p>
+<p><a href="https://www.symbaloo.com/home/mix/13eOcXMU06" title="">Herramientas digitales para el profesorado</a></p>
+<p><a href="https://padlet.com/anachurri86/recursos-para-crear-nuestro-cuento-digital-9r3xhpf5hryr6uj7" title="">Recursos para crear nuestro cuento digital</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779291670285-hyscxu97v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Herramientas y recursos para aprender</strong></p>\n<p>Durante el proyecto utilizaremos diferentes recursos digitales para ayudarnos a crear nuestro cuento digital. Estos materiales servirán para aprender, investigar y mejorar nuestras creaciones.</p>\n<p><strong>Recursos para el alumnado</strong><br />Aquí encontrarás vídeos, herramientas y ejemplos para ayudarte a crear tu cuento digital.</p>\n<p><strong>Recursos para el profesorado</strong><br />Espacio con aplicaciones, herramientas y materiales digitales útiles para organizar y enriquecer el trabajo en el aula.</p>\n<p><a href=\"https://www.symbaloo.com/home/mix/13eOcXMU06\" title=\"\">Herramientas digitales para el profesorado</a></p>\n<p><a href=\"https://padlet.com/anachurri86/recursos-para-crear-nuestro-cuento-digital-9r3xhpf5hryr6uj7\" title=\"\">Recursos para crear nuestro cuento digital</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdaq-8panex636</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>⏳ Nuestro plan de trabajo</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>⏳ Nuestro plan de trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>⏳ Nuestro plan de trabajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdaq-8panex636</odePageId>
+      <odeBlockId>block-1779292349021-qeq6t2qxt</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdaq-8panex636</odePageId>
+          <odeBlockId>block-1779292349021-qeq6t2qxt</odeBlockId>
+          <odeIdeviceId>idevice-1779292349019-cqfth69km</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Cómo vamos a trabajar?</strong></p>
+<p>Nuestro proyecto se realizará a lo largo de diferentes sesiones en las que iremos creando poco a poco el cuento digital. Trabajaremos de forma individual y en pequeños grupos utilizando herramientas digitales adaptadas a nuestro nivel.</p>
+<p><strong>Sesiones del proyecto</strong><br />Escuchamos cuentos<br />Inventamos la historia<br />Dibujamos personajes y escenarios<br />Escribimos frases cortas<br />Montamos el cuento digital<br />Presentamos nuestro trabajo</p>
+<p><img src="{{context_path}}/content/resources/Línea temporal organización cuento digital 2º.png" width="1024" height="768" alt="Línea temporal del proyecto de creación de cuentos digitales en 2º de Primaria" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779292349019-cqfth69km","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Cómo vamos a trabajar?</strong></p>\n<p>Nuestro proyecto se realizará a lo largo de diferentes sesiones en las que iremos creando poco a poco el cuento digital. Trabajaremos de forma individual y en pequeños grupos utilizando herramientas digitales adaptadas a nuestro nivel.</p>\n<p><strong>Sesiones del proyecto</strong><br />Escuchamos cuentos<br />Inventamos la historia<br />Dibujamos personajes y escenarios<br />Escribimos frases cortas<br />Montamos el cuento digital<br />Presentamos nuestro trabajo</p>\n<p><img src=\"{{context_path}}/content/resources/Línea temporal organización cuento digital 2º.png\" width=\"1024\" height=\"768\" alt=\"Línea temporal del proyecto de creación de cuentos digitales en 2º de Primaria\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdas-0p0z9sdjt</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>💻 Actividades del proyecto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>💻 Actividades del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>💻 Actividades del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdas-0p0z9sdjt</odePageId>
+      <odeBlockId>block-1779292738484-8ur4qlq7b</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdas-0p0z9sdjt</odePageId>
+          <odeBlockId>block-1779292738484-8ur4qlq7b</odeBlockId>
+          <odeIdeviceId>idevice-1779292738482-d5jjki5le</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué actividades vamos a realizar?</strong></p>
+<p><strong> Sesión 1 – Escuchamos cuentos</strong><br /> <strong>Tarea:</strong> Escuchar cuentos e identificar personajes, inicio, nudo y desenlace.<br /> <strong>Agrupamiento: </strong>Grupo de cuatro<br /><strong> Herramienta digital:</strong> YouTube + pizarra digital<br /><strong> Espacio: </strong>Aula<br /> <strong>Tiempo:</strong> 60 minutos</p>
+<p><strong>Sesión 2 – Planificamos nuestro cuento</strong><br /><strong>Tarea:</strong> Deciden personajes, escenario y qué sucede en el cuento.<br /><strong>Agrupamiento: </strong>Grupos de cuatro<br /><strong>Herramienta digital: </strong>plantilla en papel<br /><strong>Espacio: </strong>Aula<br /><strong>Tiempo: </strong>60 minutos</p>
+<p><strong>Sesión 3 – Ilustramos personajes y escenas</strong><br /><strong>Tarea: </strong>Elaboran las ilustraciones del cuento.<br /><strong>Agrupamiento:</strong> Individual y grupos.<br /><strong>Herramienta digital:</strong> Pixabay<br /><strong>Espacio: </strong>Aula <br /><strong>Tiempo:</strong> 60 minutos</p>
+<p><strong>Sesión 4 – Escribimos frases cortas</strong><br /><strong>Tarea:</strong> Escribir frases sencillas para cada escena del cuento.<br /><strong>Agrupamiento:</strong> Parejas y grupo.<br /><strong>Herramienta digital:</strong> Google Slides<br /><strong>Espacio:</strong> Aula<br /><strong>Tiempo: </strong>60 minutos</p>
+<p><strong>Sesión 5 – Montamos el cuento digital</strong><br /><strong>Tarea: </strong>Organizar imágenes y texto en el cuento digital.<br /><strong>Agrupamiento: </strong>grupos de cuatro<br /><strong>Herramienta digital:</strong> Google Slides<br /><strong>Espacio: </strong>Aula <br /><strong>Tiempo:</strong> 90 minutos</p>
+<p><strong>Sesión 6 – "Grabamos" nuestro cuento digital</strong><br /><strong>Tarea: </strong>Leer y, si es posible, grabar el cuento realizado<br /><strong>Agrupamiento:</strong> Grupos de cuatro<br /><strong>Herramienta digital:</strong> tablets<br /><strong>Espacio:</strong> Aula<br /><strong>Tiempo:</strong> 60 minutos</p>
+<p><strong>Sesión 7 – Presentamos nuestro cuento digital</strong><br /><strong>Tarea: </strong>Exposición final al grupo clase.<br /><strong>Agrupamiento:</strong> Grupos de cuatro<br /><strong>Herramienta digital: </strong>Google Slides + pizarra digital<br /><strong>Espacio: </strong>Aula<br /><strong>Tiempo:</strong> 60 minutos</p>
+<p></p>
+<p><strong>Uso responsable de la tecnología</strong><br />✔ Respetamos turnos de palabra<br />✔ Cuidamos los dispositivos digitales<br />✔ No compartimos datos personales<br />✔ Trabajamos de forma colaborativa y respetuosa</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779292738482-d5jjki5le","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué actividades vamos a realizar?</strong></p>\n<p><strong> Sesión 1 – Escuchamos cuentos</strong><br /> <strong>Tarea:</strong> Escuchar cuentos e identificar personajes, inicio, nudo y desenlace.<br /> <strong>Agrupamiento: </strong>Grupo de cuatro<br /><strong> Herramienta digital:</strong> YouTube + pizarra digital<br /><strong> Espacio: </strong>Aula<br /> <strong>Tiempo:</strong> 60 minutos</p>\n<p><strong>Sesión 2 – Planificamos nuestro cuento</strong><br /><strong>Tarea:</strong> Deciden personajes, escenario y qué sucede en el cuento.<br /><strong>Agrupamiento: </strong>Grupos de cuatro<br /><strong>Herramienta digital: </strong>plantilla en papel<br /><strong>Espacio: </strong>Aula<br /><strong>Tiempo: </strong>60 minutos</p>\n<p><strong>Sesión 3 – Ilustramos personajes y escenas</strong><br /><strong>Tarea: </strong>Elaboran las ilustraciones del cuento.<br /><strong>Agrupamiento:</strong> Individual y grupos.<br /><strong>Herramienta digital:</strong> Pixabay<br /><strong>Espacio: </strong>Aula <br /><strong>Tiempo:</strong> 60 minutos</p>\n<p><strong>Sesión 4 – Escribimos frases cortas</strong><br /><strong>Tarea:</strong> Escribir frases sencillas para cada escena del cuento.<br /><strong>Agrupamiento:</strong> Parejas y grupo.<br /><strong>Herramienta digital:</strong> Google Slides<br /><strong>Espacio:</strong> Aula<br /><strong>Tiempo: </strong>60 minutos</p>\n<p><strong>Sesión 5 – Montamos el cuento digital</strong><br /><strong>Tarea: </strong>Organizar imágenes y texto en el cuento digital.<br /><strong>Agrupamiento: </strong>grupos de cuatro<br /><strong>Herramienta digital:</strong> Google Slides<br /><strong>Espacio: </strong>Aula <br /><strong>Tiempo:</strong> 90 minutos</p>\n<p><strong>Sesión 6 – \"Grabamos\" nuestro cuento digital</strong><br /><strong>Tarea: </strong>Leer y, si es posible, grabar el cuento realizado<br /><strong>Agrupamiento:</strong> Grupos de cuatro<br /><strong>Herramienta digital:</strong> tablets<br /><strong>Espacio:</strong> Aula<br /><strong>Tiempo:</strong> 60 minutos</p>\n<p><strong>Sesión 7 – Presentamos nuestro cuento digital</strong><br /><strong>Tarea: </strong>Exposición final al grupo clase.<br /><strong>Agrupamiento:</strong> Grupos de cuatro<br /><strong>Herramienta digital: </strong>Google Slides + pizarra digital<br /><strong>Espacio: </strong>Aula<br /><strong>Tiempo:</strong> 60 minutos</p>\n<p></p>\n<p><strong>Uso responsable de la tecnología</strong><br />✔ Respetamos turnos de palabra<br />✔ Cuidamos los dispositivos digitales<br />✔ No compartimos datos personales<br />✔ Trabajamos de forma colaborativa y respetuosa</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdat-bubzn18pv</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>✅ ¿Cómo te voy a evaluar?</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>✅ ¿Cómo te voy a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>✅ ¿Cómo te voy a evaluar?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdat-bubzn18pv</odePageId>
+      <odeBlockId>block-1779293965961-ogqiijesz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdat-bubzn18pv</odePageId>
+          <odeBlockId>block-1779293965961-ogqiijesz</odeBlockId>
+          <odeIdeviceId>idevice-1779293965958-qtdtnow95</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Evaluación del proyecto</strong><br />La evaluación del proyecto será continua, formativa y global. Se utilizarán diferentes instrumentos para valorar el proceso de aprendizaje del alumnado y el producto final.</p>
+<p><strong>1. Rúbrica de evaluación</strong></p>
+<p><strong><img src="{{context_path}}/content/resources/Instrumentos de evaluación.png" width="1280" height="1810" alt="“Rúbrica de evaluación del proyecto de cuento digital”" /></strong></p>
+<p><strong>2. Lista de cotejo</strong></p>
+<p><strong><img src="{{context_path}}/content/resources/Instrumentos de evaluación (1).png" width="1280" height="1810" alt="“Lista de cotejo de observación del alumnado”" /></strong></p>
+<p><strong>3. Diana de autoevaluación</strong></p>
+<p><strong><img src="{{context_path}}/content/resources/Instrumentos de evaluación (2).png" width="1280" height="1810" alt="“Diana de autoevaluación del alumnado”" /></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779293965958-qtdtnow95","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Evaluación del proyecto</strong><br />La evaluación del proyecto será continua, formativa y global. Se utilizarán diferentes instrumentos para valorar el proceso de aprendizaje del alumnado y el producto final.</p>\n<p><strong>1. Rúbrica de evaluación</strong></p>\n<p><strong><img src=\"{{context_path}}/content/resources/Instrumentos de evaluación.png\" width=\"1280\" height=\"1810\" alt=\"“Rúbrica de evaluación del proyecto de cuento digital”\" /></strong></p>\n<p><strong>2. Lista de cotejo</strong></p>\n<p><strong><img src=\"{{context_path}}/content/resources/Instrumentos de evaluación (1).png\" width=\"1280\" height=\"1810\" alt=\"“Lista de cotejo de observación del alumnado”\" /></strong></p>\n<p><strong>3. Diana de autoevaluación</strong></p>\n<p><strong><img src=\"{{context_path}}/content/resources/Instrumentos de evaluación (2).png\" width=\"1280\" height=\"1810\" alt=\"“Diana de autoevaluación del alumnado”\" /></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdau-w76rj54q1</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>📚 Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>📚 Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>📚 Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdau-w76rj54q1</odePageId>
+      <odeBlockId>block-1779294436750-70edhcfks</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdau-w76rj54q1</odePageId>
+          <odeBlockId>block-1779294436750-70edhcfks</odeBlockId>
+          <odeIdeviceId>idevice-1779294436747-c9vy6r9ji</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Guía didáctica del proyecto</strong></p>
+<p><br /><strong>Relación entre tareas y criterios de evaluación</strong><br />Este proyecto de creación de un cuento digital para 2º de Educación Primaria se ha diseñado integrando diferentes tareas progresivas que permiten el desarrollo de la competencia comunicativa y digital del alumnado.</p>
+<p>Las actividades se relacionan con los siguientes criterios de evaluación:</p>
+<p>Comprensión de textos orales y escritos sencillos<br />Producción de textos breves y coherentes<br />Participación en situaciones de comunicación oral<br />Uso básico y responsable de herramientas digitales<br />Trabajo cooperativo y respeto en el aula</p>
+<p><strong>Integración de tecnologías digitales</strong><br />Las tecnologías digitales se utilizan como medio para crear, comunicar y presentar el aprendizaje, favoreciendo un uso responsable, seguro y colaborativo de las mismas.</p>
+<p><strong>Metodología</strong><br />Se aplica una metodología activa basada en:</p>
+<p>- Aprendizaje cooperativo<br />- Aprendizaje basado en proyectos (ABP)<br />- Enfoque competencial<br />- Principios del Diseño Universal para el Aprendizaje (DUA)</p>
+<p><strong>Observaciones</strong><br />El proyecto puede adaptarse según el nivel del alumnado, los recursos disponibles en el centro y las necesidades educativas específicas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779294436747-c9vy6r9ji","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Guía didáctica del proyecto</strong></p>\n<p><br /><strong>Relación entre tareas y criterios de evaluación</strong><br />Este proyecto de creación de un cuento digital para 2º de Educación Primaria se ha diseñado integrando diferentes tareas progresivas que permiten el desarrollo de la competencia comunicativa y digital del alumnado.</p>\n<p>Las actividades se relacionan con los siguientes criterios de evaluación:</p>\n<p>Comprensión de textos orales y escritos sencillos<br />Producción de textos breves y coherentes<br />Participación en situaciones de comunicación oral<br />Uso básico y responsable de herramientas digitales<br />Trabajo cooperativo y respeto en el aula</p>\n<p><strong>Integración de tecnologías digitales</strong><br />Las tecnologías digitales se utilizan como medio para crear, comunicar y presentar el aprendizaje, favoreciendo un uso responsable, seguro y colaborativo de las mismas.</p>\n<p><strong>Metodología</strong><br />Se aplica una metodología activa basada en:</p>\n<p>- Aprendizaje cooperativo<br />- Aprendizaje basado en proyectos (ABP)<br />- Enfoque competencial<br />- Principios del Diseño Universal para el Aprendizaje (DUA)</p>\n<p><strong>Observaciones</strong><br />El proyecto puede adaptarse según el nivel del alumnado, los recursos disponibles en el centro y las necesidades educativas específicas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdav-nki6926jy</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>🌟 Producto final</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🌟 Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>🌟 Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdav-nki6926jy</odePageId>
+      <odeBlockId>block-1779294688969-3swfff7to</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdav-nki6926jy</odePageId>
+          <odeBlockId>block-1779294688969-3swfff7to</odeBlockId>
+          <odeIdeviceId>idevice-1779294688968-ztaablzj7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Producto final del proyecto</strong></p>
+<p><br /><strong>¿Qué vamos a crear?</strong><br />El alumnado elaborará en pequeños grupos un cuento digital interactivo.</p>
+<p>Este cuento incluirá:</p>
+<p>- personajes creados por el alumnado<br />- ilustraciones realizadas en clase<br />- frases sencillas escritas en grupo<br />- narración oral <br />- presentación final al grupo clase</p>
+<p><strong>Herramientas utilizadas</strong><br />Durante la creación del producto final se utilizarán herramientas digitales adaptadas al nivel del alumnado como:</p>
+<p>Google Slides<br />Pixabay<br />Tablets/ grabadora</p>
+<p></p>
+<p><strong>Objetivo del producto final</strong><br />Desarrollar la creatividad, la expresión oral y escrita, el trabajo cooperativo y la competencia digital mediante la creación de un cuento digital.</p>
+<p><strong>Presentación</strong><br />Cada grupo presentará su cuento al resto de la clase utilizando la pizarra digital, explicando su historia y realizando la narración del mismo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779294688968-ztaablzj7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Producto final del proyecto</strong></p>\n<p><br /><strong>¿Qué vamos a crear?</strong><br />El alumnado elaborará en pequeños grupos un cuento digital interactivo.</p>\n<p>Este cuento incluirá:</p>\n<p>- personajes creados por el alumnado<br />- ilustraciones realizadas en clase<br />- frases sencillas escritas en grupo<br />- narración oral <br />- presentación final al grupo clase</p>\n<p><strong>Herramientas utilizadas</strong><br />Durante la creación del producto final se utilizarán herramientas digitales adaptadas al nivel del alumnado como:</p>\n<p>Google Slides<br />Pixabay<br />Tablets/ grabadora</p>\n<p></p>\n<p><strong>Objetivo del producto final</strong><br />Desarrollar la creatividad, la expresión oral y escrita, el trabajo cooperativo y la competencia digital mediante la creación de un cuento digital.</p>\n<p><strong>Presentación</strong><br />Cada grupo presentará su cuento al resto de la clase utilizando la pizarra digital, explicando su historia y realizando la narración del mismo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpfltdaw-uqy281hg1</odePageId>
+  <odeParentPageId>page-mpfltdah-r7y1bvgf1</odeParentPageId>
+  <pageName>©️ Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>©️ Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>©️ Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpfltdaw-uqy281hg1</odePageId>
+      <odeBlockId>block-1779294866493-p2r4oe0c2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpfltdaw-uqy281hg1</odePageId>
+          <odeBlockId>block-1779294866493-p2r4oe0c2</odeBlockId>
+          <odeIdeviceId>idevice-1779294866491-3vky9v80c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Créditos</strong></p>
+<p><br /><strong>Autor/a: </strong>Ana Pilar López Marín<br /><strong>Centro educativo:</strong> CEIP Torremar<br /><strong>Etapa: </strong>Educación Primaria<br /><strong>Nivel:</strong> 2º de Primaria</p>
+<p><strong>Descripción</strong><br />Proyecto educativo para la creación de un cuento digital mediante metodologías activas y uso de herramientas digitales.</p>
+<p><strong>Licencia</strong><br />Creative Commons: CC BY-NC-SA</p>
+<p><strong>Herramientas utilizadas</strong><br />Canva<br />eXeLearning<br />Google Slides<br />Pixabay<br />YouTube</p>
+<p>📥<strong> Descarga del proyecto editable</strong><br />Puedes descargar el archivo editable del proyecto aquí:</p>
+<p><a href="https://drive.google.com/file/d/1OOC_3rBx-qXvXJwlR-IZ-TxGhFYtGAkh/view?usp=sharing" title="">Descargar proyecto eXeLearning (.elpx)</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779294866491-3vky9v80c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Créditos</strong></p>\n<p><br /><strong>Autor/a: </strong>Ana Pilar López Marín<br /><strong>Centro educativo:</strong> CEIP Torremar<br /><strong>Etapa: </strong>Educación Primaria<br /><strong>Nivel:</strong> 2º de Primaria</p>\n<p><strong>Descripción</strong><br />Proyecto educativo para la creación de un cuento digital mediante metodologías activas y uso de herramientas digitales.</p>\n<p><strong>Licencia</strong><br />Creative Commons: CC BY-NC-SA</p>\n<p><strong>Herramientas utilizadas</strong><br />Canva<br />eXeLearning<br />Google Slides<br />Pixabay<br />YouTube</p>\n<p>📥<strong> Descarga del proyecto editable</strong><br />Puedes descargar el archivo editable del proyecto aquí:</p>\n<p><a href=\"https://drive.google.com/file/d/1OOC_3rBx-qXvXJwlR-IZ-TxGhFYtGAkh/view?usp=sharing\" title=\"\">Descargar proyecto eXeLearning (.elpx)</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
